@@ -1,0 +1,9 @@
+{% extends "menu.html" %}
+
+{% block page_content %}
+<h1>Olá, {{ username }}!</h1>
+<hr>
+<h2>O seu navegador é: {{ user_agent }}</h2>
+<h2>O IP do computador remoto é: {{ remote_addr }}</h2>
+<h2>O host da aplicação é: {{ host }}</h2>
+{% endblock %}
